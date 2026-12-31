@@ -14,8 +14,8 @@ const ja = {
       operation: (
         <>
           このサービスは
-          <CustomLink href="https://twitter.com/kamite0611" target="_blank">
-            @kamite0611
+          <CustomLink href="https://x.com/kamitezaurus" target="_blank">
+            @kamitezaurus
           </CustomLink>
           が運営しています
         </>
